@@ -1,0 +1,26 @@
+{
+  "name": "Kandukuri Eekshith Sai",
+  "headline": "Kandukuri Eekshith Sai",
+  "subheadline": "AI / Deep Learning Engineer | B.Tech CSE (AI & ML)",
+  "bio": [
+    "AI and Deep Learning enthusiast with hands-on experience in building real-world NLP and ML systems.",
+    "Passionate about building intelligent systems for semantic search, automation and AI applications."
+  ],
+  "about": "AI and Deep Learning enthusiast with experience building machine learning systems and AI applications.",
+  "education": [],
+  "experience": [],
+  "activities": [],
+  "projects": [],
+  "skills": {
+    "programming": ["Python", "SQL", "C++"],
+    "ai": ["PyTorch", "TensorFlow", "Scikit-learn"],
+    "domains": ["Machine Learning", "Deep Learning", "NLP"],
+    "tools": ["Git", "GitHub", "Linux", "VS Code"]
+  },
+  "contact": {
+    "email": "eekshithsai22925@gmail.com",
+    "phone": "+91-8143249793",
+    "github": "https://github.com/eekshith09",
+    "linkedin": "https://www.linkedin.com/in/eekshith-sai-kandukuri-79b50a289"
+  }
+}

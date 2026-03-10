@@ -136,7 +136,7 @@ const HomePage = ({ profile }: { profile: Profile }) => (
     >
       <div className="w-64 h-64 sm:w-80 sm:h-80 rounded-3xl overflow-hidden doodle-border p-2 bg-white shadow-2xl rotate-3 hover:rotate-0 transition-transform duration-500">
   <img 
-    src="/public/profile.jpg"
+    src="/profile.jpg"
     alt={profile.name}
     className="w-full h-full object-cover rounded-2xl"
   />
@@ -578,11 +578,11 @@ export default function App() {
   const [profile, setProfile] = useState<Profile | null>(null);
 
   useEffect(() => {
-    fetch("/api/profile")
-      .then(res => res.json())
-      .then(data => setProfile(data))
-      .catch(err => console.error("Error fetching profile:", err));
-  }, []);
+  fetch("/profile.json")
+    .then(res => res.json())
+    .then(data => setProfile(data))
+    .catch(err => console.error("Error loading profile:", err));
+}, []);
 
   if (!profile) return (
     <div className="h-screen w-screen flex items-center justify-center bg-ivory">
