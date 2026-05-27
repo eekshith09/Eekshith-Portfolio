@@ -35,13 +35,21 @@ export default function JarvisAssistant() {
         body: JSON.stringify({ message: userMsg })
       });
 
-      const data = await response.json();
+      const data = await response.json().catch(() => ({}));
+      if (!response.ok) {
+        // backend may return { error: "..." }
+        const backendError = typeof data.error === "string" ? data.error : "Unknown server error";
+        throw new Error(backendError);
+      }
+
       if (data.error) throw new Error(data.error);
-      
+      if (!data.text) throw new Error("JARVIS returned no text.");
+
       setMessages(prev => [...prev, { role: "bot", text: data.text }]);
     } catch (error) {
       console.error("Chat Error:", error);
-      setMessages(prev => [...prev, { role: "bot", text: "Sorry, I encountered an error. Please try again later." }]);
+      const msg = error instanceof Error ? error.message : "Unknown error";
+      setMessages(prev => [...prev, { role: "bot", text: `JARVIS error: ${msg}` }]);
     } finally {
       setIsLoading(false);
     }
