@@ -29,7 +29,8 @@ export default function JarvisAssistant() {
     setIsLoading(true);
 
     try {
-      const response = await fetch("/api/chat-jarvis", {
+      
+      const response = await fetch("https://eekshith-portfolio.onrender.com/api/chat-jarvis"), {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ message: userMsg })
@@ -138,3 +139,5 @@ export default function JarvisAssistant() {
     </div>
   );
 }
+
+
