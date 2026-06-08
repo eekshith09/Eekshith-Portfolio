@@ -42,6 +42,8 @@
   ],
 
   "experience": [
+    {"Company": "Pick At Store", "Role": "Technical Intern", "Period": "June-August 2026", "description": "Assisted in designing and improving core platform functionalities, including merchant onboarding systems, survey management workflows, Google API integrations, route-based store discovery features, and backend data flow optimization. Contributed to technical documentation, system design discussions, and scalable solution planning for a retail technology platform."
+    }
     {
       "company": "Future Interns",
       "role": "Machine Learning Intern",
@@ -69,7 +71,8 @@
       "category": "AI Research / Multimodal AI",
       "tech": ["Python", "PyTorch", "CLIP", "Vector Embeddings", "Deep Learning"],
       "description": "Multimodal AI system aligning images and text in a shared embedding space for semantic search.",
-      "github": "https://github.com/eekshith09/Cross-Modal-Retrieval"
+      "github": "https://github.com/eekshith09/Cross-Modal-Retrieval",
+      
     },
     {
       "id": "customer-support-chatbot",
@@ -93,7 +96,8 @@
       "category": "Machine Learning",
       "tech": ["Python", "Pandas", "Scikit-learn", "XGBoost"],
       "description": "Predicts telecom customers likely to churn using Logistic Regression, Random Forest, and XGBoost.",
-      "github": "https://github.com/eekshith09/Churn-Prediction-ML"
+      "github": "https://github.com/eekshith09/Churn-Prediction-ML",
+      "deployment": "https://eekshith-portfolio.vercel.app/"
     },
     {
       "id": "sales-forecasting",

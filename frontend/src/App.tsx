@@ -12,6 +12,7 @@ import {
   Github, 
   Linkedin, 
   Mail, 
+  Globe,
   Phone, 
   FileText, 
   ExternalLink,
@@ -44,6 +45,8 @@ interface Project {
   tech: string[];
   description: string;
   github?: string;
+  deployment?: string;
+  linkedin?: string;
 }
 
 interface Profile {
